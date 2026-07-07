@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Loan Prediction System</title>
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Credit Risk Prediction System</h2>
+        <p>Enter applicant details to predict loan default risk.</p>
+        
+        <form action="/predict" method="POST">
+            <div class="form-group">
+                <label>Age:</label>
+                <input type="number" name="person_age" required placeholder="e.g. 25">
+            </div>
+            
+            <div class="form-group">
+                <label>Annual Income ($):</label>
+                <input type="number" name="person_income" required placeholder="e.g. 55000">
+            </div>
+            
+            <div class="form-group">
+                <label>Home Ownership:</label>
+                <select name="person_home_ownership" required>
+                    <option value="RENT">Rent</option>
+                    <option value="OWN">Own</option>
+                    <option value="MORTGAGE">Mortgage</option>
+                    <option value="OTHER">Other</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Employment Length (Years):</label>
+                <input type="number" step="0.1" name="person_emp_length" required placeholder="e.g. 3.5">
+            </div>
+            
+            <div class="form-group">
+                <label>Loan Intent:</label>
+                <select name="loan_intent" required>
+                    <option value="PERSONAL">Personal</option>
+                    <option value="EDUCATION">Education</option>
+                    <option value="MEDICAL">Medical</option>
+                    <option value="VENTURE">Venture</option>
+                    <option value="HOMEIMPROVEMENT">Home Improvement</option>
+                    <option value="DEBTCONSOLIDATION">Debt Consolidation</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Loan Grade:</label>
+                <select name="loan_grade" required>
+                    <option value="A">A</option>
+                    <option value="B">B</option>
+                    <option value="C">C</option>
+                    <option value="D">D</option>
+                    <option value="E">E</option>
+                    <option value="F">F</option>
+                    <option value="G">G</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Loan Amount ($):</label>
+                <input type="number" name="loan_amnt" required placeholder="e.g. 10000">
+            </div>
+            
+            <div class="form-group">
+                <label>Interest Rate (%):</label>
+                <input type="number" step="0.01" name="loan_int_rate" required placeholder="e.g. 10.5">
+            </div>
+            
+            <div class="form-group">
+                <label>Loan Percent of Income (0.0 to 1.0):</label>
+                <input type="number" step="0.01" name="loan_percent_income" required placeholder="e.g. 0.15">
+            </div>
+            
+            <div class="form-group">
+                <label>Historical Default on File:</label>
+                <select name="cb_person_default_on_file" required>
+                    <option value="N">No</option>
+                    <option value="Y">Yes</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Credit History Length (Years):</label>
+                <input type="number" name="cb_person_cred_hist_length" required placeholder="e.g. 4">
+            </div>
+            
+            <button type="submit" class="btn">Predict Risk</button>
+        </form>
+    </div>
+</body>
+</html>

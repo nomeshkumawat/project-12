@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishi AI - Farmer Guider App</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg custom-navbar shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="/">🌾 Krishi AI</a>
+            <div class="collapse navbar-collapse justify-content-end">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link text-warning" href="/">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/crop_recommend">Crop Predictor</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/fertilizer_recommend">Fertilizer Predictor</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5 text-center">
+        <div class="glass-card mx-auto" style="max-width: 900px; padding: 50px;">
+            <h1 class="fw-bold mb-3" style="color: #1de9b6 !important; font-size: 2.5rem;">Welcome to Farmer Guider App 🌾</h1>
+            <p class="lead text-light mb-5">Smart AI Assistant for your farming needs. Analyze your soil and get the best recommendations.</p>
+            
+            <div class="row justify-content-center gap-4">
+                <div class="col-md-5">
+                    <div class="card h-100 shadow text-dark" style="background: rgba(255, 255, 255, 0.95); border-radius: 15px;">
+                        <div class="card-body p-4 text-center">
+                            <h3 class="card-title text-success fw-bold mb-3">🌱 Crop</h3>
+                            <p class="card-text text-muted mb-4">Find out the best crop to grow based on your soil and weather conditions.</p>
+                            <a href="/crop_recommend" class="btn btn-primary w-100 py-2" style="border-radius: 10px;">Go to Crop Predictor</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-5">
+                    <div class="card h-100 shadow text-dark" style="background: rgba(255, 255, 255, 0.95); border-radius: 15px;">
+                        <div class="card-body p-4 text-center">
+                            <h3 class="card-title text-warning fw-bold mb-3">🧪 Fertilizer</h3>
+                            <p class="card-text text-muted mb-4">Get the right fertilizer advice to maximize your crop yield and soil health.</p>
+                            <a href="/fertilizer_recommend" class="btn btn-success w-100 py-2" style="border-radius: 10px;">Go to Fertilizer Predictor</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

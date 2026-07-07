@@ -1,0 +1,138 @@
+/* =========================================
+   1. GLOBAL STYLES & BACKGROUND
+========================================= */
+body {
+    /* Yahan 'your_image_name.jpg' ki jagah apni image ka naam likhein */
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('your_image_name.jpg') no-repeat center center fixed !important;
+    background-size: cover !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    color: #ffffff;
+}
+
+/* =========================================
+   2. PREMIUM NAVBAR
+========================================= */
+.custom-navbar {
+    background: rgba(15, 23, 42, 0.85) !important; /* Dark bluish-black with transparency */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 15px 0;
+}
+
+.custom-navbar .navbar-brand {
+    color: #1de9b6 !important;
+    font-weight: 700;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.custom-navbar .nav-link {
+    color: #e2e8f0 !important;
+    font-weight: 500;
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #1de9b6 !important;
+}
+
+/* =========================================
+   3. GLASSMORPHISM CARD (The Core UI)
+========================================= */
+.glass-card {
+    background: rgba(15, 23, 42, 0.65); /* Semi-transparent dark background */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-card:hover {
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.7);
+}
+
+/* =========================================
+   4. FORM INPUTS (Clean & Transparent)
+========================================= */
+.glass-card label {
+    color: #e2e8f0;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+}
+
+.form-control {
+    background: rgba(255, 255, 255, 0.9) !important;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    padding: 10px 15px;
+    color: #1e293b !important;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    background: #ffffff !important;
+    border-color: #1de9b6;
+    box-shadow: 0 0 15px rgba(29, 233, 182, 0.4);
+    outline: none;
+}
+
+/* =========================================
+   5. CUSTOM BUTTONS (Gradients & Hover)
+========================================= */
+.btn {
+    border-radius: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    border: none !important;
+}
+
+/* Crop Button */
+.btn-primary {
+    background: linear-gradient(135deg, #059669, #10b981) !important;
+    color: white !important;
+    box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #10b981, #059669) !important;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.5);
+}
+
+/* Fertilizer Button */
+.btn-success {
+    background: linear-gradient(135deg, #d97706, #f59e0b) !important;
+    color: white !important;
+    box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
+}
+
+.btn-success:hover {
+    background: linear-gradient(135deg, #f59e0b, #d97706) !important;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.5);
+}
+
+/* Outline Buttons (For Result Page) */
+.btn-outline-light:hover {
+    color: #0f172a !important;
+    transform: translateY(-2px);
+}
+
+.btn-outline-warning {
+    border: 2px solid #fbc02d !important;
+    color: #fbc02d !important;
+}
+
+.btn-outline-warning:hover {
+    background: #fbc02d !important;
+    color: #0f172a !important;
+    transform: translateY(-2px);
+}
